@@ -1,7 +1,7 @@
 {
-  "name": "template-ts-vite",
+  "name": "pac-man-clone",
   "version": "1.2.0",
-  "description": "Excalibur TypeScript template for Vite",
+  "description": "Pac-Man clone built with Excalibur and TypeScript",
   "main": "src/main.ts",
   "scripts": {
     "dev": "vite",
@@ -21,12 +21,12 @@
     "vite",
     "game-engine"
   ],
-  "author": "Erik Onarheim",
-  "license": "BSD-2-Clause",
+  "author": "Andrew Huntington",
+  "license": "TBD",
   "bugs": {
-    "url": "https://github.com/excaliburjs/template-ts-vite/issues"
+    "url": "https://github.com/AndrewHuntington/pac-man-clone/issues"
   },
-  "homepage": "https://github.com/excaliburjs/template-ts-vite#readme",
+  "homepage": "https://github.com/AndrewHuntington/pac-man-clone",
   "dependencies": {
     "excalibur": "0.31.0"
   },
