@@ -8,7 +8,6 @@ import {
   Side,
   vec,
 } from "excalibur";
-import { Resources } from "./resources";
 
 // Actors are the main unit of composition you'll likely use, anything that you want to draw and move around the screen
 // is likely built with an actor
@@ -31,11 +30,12 @@ export class Player extends Actor {
       // Firefox: https://addons.mozilla.org/en-US/firefox/addon/excalibur-dev-tools/
       name: "Player",
       pos: vec(150, 150),
-      width: 100,
-      height: 100,
+      width: 16,
+      height: 16,
       color: Color.Yellow,
       // anchor: vec(0, 0), // Actors default center colliders and graphics with anchor (0.5, 0.5)
       // collisionType: CollisionType.Active, // Collision Type Active means this participates in collisions read more https://excaliburjs.com/docs/collisiontypes
+      z: 1, // z-index is the draw order, higher numbers are drawn on top of lower numbers
     });
   }
 
